@@ -1,0 +1,6 @@
+{
+  "name": "VOLTTECH",
+  "description": "A premium, responsive electronics eCommerce showcase website featuring modern product grids, sidebars, interactive cart, and clean typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
